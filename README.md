@@ -1,5 +1,6 @@
 # tlosint-Tools
 tlosint OS Tools script default
+## Just copy this script and execute
 ```bash
 #!/bin/zsh
 
